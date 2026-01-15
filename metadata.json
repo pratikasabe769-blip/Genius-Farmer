@@ -1,0 +1,7 @@
+{
+  "name": "Genius Farmer",
+  "description": "Genius Farmer: Instant crop disease identification and treatment solutions.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
